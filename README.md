@@ -294,6 +294,8 @@ Copyright (c) 2026 Content Workbench. All rights reserved.
 
 ### 三个平台镜像与目录缓存
 
+「荣耀时刻」使用 `cw-imported-style-v4`。按正文图片出现顺序套用封面、错位插图和两组 SVG 动效。使用支持该格式的狐文客户端。走中转推送时，中转服务也需支持相同的 SVG 标签和关键帧属性。示例配图和正文可在 [完整预览](documents/honor-moments.html) 查看。
+
 GitCode `wendao-ai/wendao-ai-template-market` 是唯一写入源，原生 Push 镜像同步到 GitHub、Gitee 的 `wendaoai/wendao-ai-template-market`。
 修改资源后运行现有校验与 `node scripts/sync-index.mjs`，确保 `data/manifest.json` 中的分类版本、SHA-256 与数量对应实际目录字节。
 客户端按需读取分类，并校验目录与资源内容；切换镜像不改变模板 ID 或已安装版本。

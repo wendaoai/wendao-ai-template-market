@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
   "marketId": "wendao-ai-template-market",
-  "marketVersion": "1.3.26",
-  "generatedAt": "2026-11-26T20:15:28+08:00",
+  "marketVersion": "1.3.29",
+  "generatedAt": "2026-12-09T16:58:57+08:00",
   "catalogs": [
     {
       "type": "html-templates",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "path": "catalogs/html-templates.json",
-      "sha256": "223ff22255515f224a3bf9ca9259d7d75e0ff2f3fca8ce10d33f72c07ce26e9b",
-      "count": 40
+      "sha256": "1c556ed64a2595bc12f98fb47da86eaec3d47811e511f20c1769f0c053b1d348",
+      "count": 41
     },
     {
       "type": "md-templates",

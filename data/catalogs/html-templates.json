@@ -1,8 +1,44 @@
 {
   "schemaVersion": 2,
   "type": "html-templates",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "resources": [
+    {
+      "id": "cw-html-honor-moments",
+      "type": "html-template",
+      "version": "1.0.0",
+      "name": "荣耀时刻",
+      "description": "深蓝圆弧封面、竖排题签和季度月份栏，正文图片带滑动缩放和旋转动效。需要支持 SVG 动效模板的新版狐文。",
+      "tags": [
+        "SVG 动效",
+        "蓝白杂志",
+        "人物风采",
+        "季度回顾"
+      ],
+      "assetPath": "assets/templates/honor-moments.json",
+      "previewPath": "previews/templates/honor-moments.jpg",
+      "byteSize": 51096,
+      "previewByteSize": 459089,
+      "sha256": "26aae00edddf14799b986d82586aa728ad53ff59a8c7ca41ee6e92529504560d",
+      "previewSha256": "68c7e756a1e7802dc48f0c9b66162d1829b56f12f0ba75a9b5fa5f5c1a247418",
+      "mimeType": "application/json",
+      "previewMimeType": "image/jpeg",
+      "license": "workbench-original",
+      "attribution": "狐文实现。版式与动效参考用户提供的秀米图文。",
+      "featured": true,
+      "updatedAt": "2026-12-09T15:59:19+08:00",
+      "details": {
+        "categoryId": "creative",
+        "category": "多彩创意",
+        "backgroundKind": "none",
+        "compatible": true,
+        "compatibility": "full",
+        "adaptation": "workbench-imported-style-v4",
+        "slug": "honor-moments",
+        "supportsImages": true,
+        "documentPath": "documents/honor-moments.html"
+      }
+    },
     {
       "id": "cw-html-v3-starlight-journal",
       "type": "html-template",

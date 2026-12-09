@@ -14,6 +14,8 @@
 
 ## 共享排版示例图片
 
+`honor-moments` 的版式与关键帧参考用户提供的 [秀米图文](https://c.xiumius.cn/board/v6/bxyjk/4A7XU7)。狐文独立实现模板和推送适配，使用市场已有示例图片和新写示例文字。应用到文章时从正文取图。
+
 `sample-images/reading-still-life.jpg` 为2026年10月24日通过Content Workbench已配置图片服务（gpt-image-2）生成的通用排版示例图，无文字、标识或水印。173套HTML资源共同引用同一JPEG；旧5张示例照片不再随当前市场资源分发。模板原有来源署名与许可证说明保留。
 # 完整视频工程示例（2026-11-15）
 
