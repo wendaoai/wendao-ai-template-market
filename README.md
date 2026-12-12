@@ -223,6 +223,40 @@ Copyright (c) 2026 Content Workbench. All rights reserved.
 
 维护 HTML 排版模板、Markdown 模板和图片模板。支持预览、按需安装与离线包导入；不同模板的适配和客户端要求以资源条目及下方说明为准。
 
+### 科技长文背景模板 2.2.0
+
+新增 10 套，HTML 目录共 64 套。在模板市场搜索“高科技”即可找到这一组。页首背景均由狐文图片服务使用 `gpt-image-2.5-flare` 生成，以 WebP 内嵌。更换稿件时，模板保留页首背景，文章里的图片按原顺序排版。
+
+| 完整预览 | 阅读场景 |
+| --- | --- |
+| [轨道破晓](documents/orbital-dawn.html) | 航天报道，地球晨光渐入深蓝底，金色章序标记阅读位置 |
+| [白瓷智造](documents/ceramic-motion.html) | 工业设计，机械手切入右上角，橙色圆点呼应玻璃球 |
+| [深海声呐](documents/sonar-atlas.html) | 海洋科考，海沟地形接入青绿底，页边保留测深刻度 |
+| [磁浮快线](documents/maglev-express.html) | 城市交通，复古列车插画配朱红斜签和票面虚线 |
+| [棱镜光场](documents/prism-lab.html) | 光学实验，弧形光谱下方用细彩线衬托居中章题 |
+| [芯片铜版](documents/silicon-etch.html) | 硬件拆解，芯片分层图配铜版图框和罗马章序 |
+| [光纤脉冲](documents/fiber-pulse.html) | 网络通信，蓝色光束接入暗色网格，章题左右交替 |
+| [叶脉感知](documents/botanic-sensor.html) | 自然观察，柔性传感器与叶片渐入浅绿色纸面 |
+| [声学切片](documents/acoustic-form.html) | 声音艺术，椭圆取景框下保留宽幅引语 |
+| [日照矩阵](documents/solar-array.html) | 工程观察，俯视镜场接入暖白底，章号排在题目右侧 |
+
+### 公众号长文排版 2.1.0
+
+新增 10 套 HTML 模板，目录共 54 套。通过正文留白、字级和适量装饰区分阅读节奏。独立预览使用市场现有示例照片，套用时使用文章自己的文字和配图。
+
+| 模板 | 版式与用途 |
+| --- | --- |
+| [冰裂青瓷](documents/glaze-register.html) | 圆窗配图与居中章题，适合器物和茶事 |
+| [白盒光廊](documents/gallery-lightbox.html) | 薄边展框与偏轴文字，适合建筑和摄影 |
+| [琥珀夜谈](documents/vermouth-journal.html) | 酒红引语与错位问答，适合人物访谈 |
+| [开心果索引](documents/pistachio-index.html) | 微绿章序与清单，适合知识手册 |
+| [栗红专栏](documents/saffron-feature.html) | 栗红章题与右侧配图，适合文化特写 |
+| [潮汐玻璃](documents/glass-coast.html) | 青蓝底、贴边照片与右齐章题，适合游记 |
+| [漆黑漾金](documents/lacquer-index.html) | 暖黑底与黄铜章序，适合展览和电影长文 |
+| [桑蚕绢信](documents/mulberry-letter.html) | 淡藕折角信笺，适合书信与回忆随笔 |
+| [灰紫评阅](documents/citron-review.html) | 灰紫章题与对照表，适合长篇评测 |
+| [银盐纪事](documents/silver-typeset.html) | 浅灰照片衬板与错位章题，适合摄影纪实 |
+
 ### HTML 模板颜色兼容更新 1.3.12
 
 175 套 HTML 模板统一更新为 1.3.12：在原始正文快照和可复用组件中补充颜色保护，修正紫韵图文标题越界、学院蓝笺引用及三套模板的三级/四级标题缺省颜色。同步目录摘要、独立 HTML 和画廊缓存；紫韵图文预览按实际 HTML 重新生成。模板 ID、原始来源署名、图片与 GIF 保留，Markdown 和图片模板资源未改动。
