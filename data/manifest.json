@@ -6,10 +6,10 @@
   "catalogs": [
     {
       "type": "html-templates",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "path": "catalogs/html-templates.json",
-      "sha256": "d1f97374695a0badc6cfcb12b5ee534bc39e12c2c2e0bf582dbbee66ee2f3437",
-      "count": 64
+      "sha256": "12d0a67889daa88dde1bbf07e0bed5dbef77b6818c6e784c0618cd73d0c3b145",
+      "count": 74
     },
     {
       "type": "md-templates",
@@ -42,5 +42,6 @@
   ],
   "taxonomyPath": "taxonomy/zh-CN.json",
   "assetBasePath": "assets/",
-  "previewBasePath": "previews/"
+  "previewBasePath": "previews/",
+  "updatedAt": "2026-12-13T18:45:00+08:00"
 }

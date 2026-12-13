@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "cw-html-nordic-monograph",
+  "type": "html-template",
+  "name": "北欧专刊",
+  "html": "<section data-no-dark=\"\" style=\"box-sizing:border-box;width:100%;overflow-wrap:anywhere;color:#1f2421;background-color:#f7f8f7;font-size:15.5px;line-height:1.94;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;\" id=\"cw-layout-imported\"><section data-cw-decor=\"1\" style=\"box-sizing:border-box;margin:0 7.5% 24px;padding-top:28px;\"><section style=\"box-sizing:border-box;font-size:0;line-height:0;width:44px;height:2px;background-color:#526d5f;\"></section></section><section data-no-dark=\"\" style=\"box-sizing:border-box;padding:0 7.5% 36px;\"><section data-no-dark=\"\" style=\"box-sizing:border-box;margin:22px 0 24px;\"><p style=\"color:#1f2421;font-size:17.5px;line-height:1.76;font-weight:500;margin:0;\">好的设计往往安静得几乎让人察觉不到，直到你离开它、用回粗糙的替代品时，才会忽然怀念那种顺手的克制。</p></section><section><section data-no-dark=\"\" style=\"box-sizing:border-box;\"><section data-no-dark=\"\" style=\"box-sizing:border-box;margin:36px 0 18px;padding:10px 14px;background-color:#edf1ee;border-left:3px solid #526d5f;\"><h2 style=\"margin:0;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;font-size:21px;font-weight:650;line-height:1.4;letter-spacing:0.04em;color:#1f2421;overflow-wrap:anywhere;\">材料诚实，比例自然</h2></section><section data-no-dark=\"\" style=\"box-sizing:border-box;\"><p style=\"color:#1f2421;font-size:15.5px;line-height:1.94;letter-spacing:0.03em;text-align:left;margin:0 0 18px;\">北欧建筑迷人的地方，在于很少强行扭曲材料本身。木头就是木头的纹理，灰白墙面就是灰白墙面的光泽，光线落下来便自然有了层次。</p><p style=\"color:#1f2421;font-size:15.5px;line-height:1.94;letter-spacing:0.03em;text-align:left;margin:0 0 18px;\">把这种理念搬进图文排版：字号不需要忽大忽小，配色控制在两到三种低饱和色，整篇文章立刻显得沉静耐看。</p><section data-no-dark=\"\" style=\"box-sizing:border-box;margin:28px 6%;padding:18px 20px;border-top:1px solid #dbe2dd;border-bottom:1px solid #dbe2dd;text-align:center;\"><blockquote style=\"border:0;padding:0;margin:0;\"><p style=\"margin:0;font-size:16.5px;line-height:1.75;font-weight:500;color:#1f2421;\">少一点刻意表现，多一点恰如其分。</p></blockquote></section></section></section><section data-no-dark=\"\" style=\"box-sizing:border-box;\"><section data-no-dark=\"\" style=\"box-sizing:border-box;margin:36px 0 18px;padding:10px 14px;background-color:#edf1ee;border-left:3px solid #526d5f;\"><h2 style=\"margin:0;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;font-size:21px;font-weight:650;line-height:1.4;letter-spacing:0.04em;color:#1f2421;overflow-wrap:anywhere;\">留给读者的呼吸空间</h2></section><section data-no-dark=\"\" style=\"box-sizing:border-box;\"><p style=\"color:#1f2421;font-size:15.5px;line-height:1.94;letter-spacing:0.03em;text-align:left;margin:0 0 18px;\">在移动端小屏上，行距过紧会迅速引发视觉疲劳。把行高放宽到 1.94、段间距拉开，哪怕三千字长文也能一口气读完。</p></section></section></section><section data-cw-decor=\"1\" style=\"box-sizing:border-box;font-size:0;line-height:0;width:40px;height:2px;margin:30px auto 0;background-color:#526d5f;opacity:0.75;\"></section></section></section>",
+  "layoutPrompt": "[cw-imported-style-v3:{\"root\":\"width:100%;box-sizing:border-box;overflow-wrap:anywhere;color:#1f2421;background-color:#f7f8f7;font-size:15.5px;line-height:1.94;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;\",\"elements\":{\"p\":\"color:#1f2421;font-size:15.5px;line-height:1.94;letter-spacing:0.03em;text-align:left;margin:0 0 18px;\",\"h3\":\"font-size:19px;font-weight:700;line-height:1.5;color:#526d5f;margin:26px 0 12px;letter-spacing:0.02em;\",\"h4\":\"font-size:16.5px;font-weight:650;line-height:1.6;color:#1f2421;margin:22px 0 10px;\",\"a\":\"color:#526d5f;text-decoration:underline;overflow-wrap:anywhere;\",\"em\":\"font-style:italic;color:#616e66;\",\"strong\":\"font-weight:700;color:#1f2421;\",\"img\":\"display:block;width:100%;max-width:100%;height:auto;margin:0;\",\"blockquote\":\"border:0;padding:0;margin:0;color:#1f2421;\",\"ul\":\"padding-left:1.4em;line-height:1.94;margin:8px 0 20px;color:#1f2421;\",\"ol\":\"padding-left:1.55em;line-height:1.94;margin:8px 0 20px;color:#1f2421;\",\"li\":\"margin:6px 0;padding-left:0.25em;color:#1f2421;\",\"hr\":\"height:0;border:0;border-top:1px solid #dbe2dd;margin:0;\",\"table\":\"width:100%;table-layout:fixed;border-collapse:collapse;font-size:14px;line-height:1.68;margin:20px 0 24px;color:#1f2421;\",\"td\":\"border-bottom:1px solid #dbe2dd;padding:10px 8px;overflow-wrap:anywhere;text-align:left;\",\"th\":\"background-color:#edf1ee;color:#526d5f;font-weight:700;padding:10px 8px;overflow-wrap:anywhere;text-align:left;border-bottom:1px solid #dbe2dd;\",\"pre\":\"white-space:pre-wrap;overflow-wrap:anywhere;font-size:13.5px;line-height:1.75;padding:16px;margin:18px 0 22px;background-color:#edf1ee;color:#1f2421;border-radius:6px;border:1px solid #dbe2dd;\",\"code\":\"font-family:Menlo,Consolas,monospace;font-size:0.9em;overflow-wrap:anywhere;color:inherit;\"},\"structure\":{\"version\":3,\"frame\":\"<section data-no-dark=\\\"\\\" style=\\\"box-sizing:border-box;width:100%;overflow-wrap:anywhere;color:#1f2421;background-color:#f7f8f7;font-size:15.5px;line-height:1.94;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;\\\" id=\\\"cw-layout-imported\\\"><section data-cw-decor=\\\"1\\\" style=\\\"box-sizing:border-box;margin:0 7.5% 24px;padding-top:28px;\\\"><section style=\\\"box-sizing:border-box;font-size:0;line-height:0;width:44px;height:2px;background-color:#526d5f;\\\"></section></section><section data-no-dark=\\\"\\\" style=\\\"box-sizing:border-box;padding:0 7.5% 36px;\\\">{{body}}<section data-cw-decor=\\\"1\\\" style=\\\"box-sizing:border-box;font-size:0;line-height:0;width:40px;height:2px;margin:30px auto 0;background-color:#526d5f;opacity:0.75;\\\"></section></section></section>\",\"lead\":{\"frame\":\"<section data-no-dark=\\\"\\\" style=\\\"box-sizing:border-box;margin:22px 0 24px;\\\">{{content}}</section>\",\"style\":\"font-size:17.5px;line-height:1.76;font-weight:500;color:#1f2421;\"},\"sections\":{\"2\":[{\"frame\":\"<section data-no-dark=\\\"\\\" style=\\\"box-sizing:border-box;\\\"><section data-no-dark=\\\"\\\" style=\\\"box-sizing:border-box;margin:36px 0 18px;padding:10px 14px;background-color:#edf1ee;border-left:3px solid #526d5f;\\\"><h2 style=\\\"margin:0;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;font-size:21px;font-weight:650;line-height:1.4;letter-spacing:0.04em;color:#1f2421;overflow-wrap:anywhere;\\\">{{heading}}</h2></section><section data-no-dark=\\\"\\\" style=\\\"box-sizing:border-box;\\\">{{body}}</section></section>\",\"paragraph\":{\"style\":\"color:#1f2421;font-size:15.5px;line-height:1.94;letter-spacing:0.03em;text-align:left;margin:0 0 18px;\"}}],\"3\":[{\"frame\":\"<section data-no-dark=\\\"\\\" style=\\\"box-sizing:border-box;\\\"><h3 style=\\\"font-size:19px;font-weight:700;line-height:1.5;color:#526d5f;margin:26px 0 12px;letter-spacing:0.02em;\\\">{{heading}}</h3><section data-no-dark=\\\"\\\" style=\\\"box-sizing:border-box;\\\">{{body}}</section></section>\"}],\"4\":[{\"frame\":\"<section data-no-dark=\\\"\\\" style=\\\"box-sizing:border-box;\\\"><h4 style=\\\"font-size:16.5px;font-weight:650;line-height:1.6;color:#1f2421;margin:22px 0 10px;\\\">{{heading}}</h4><section data-no-dark=\\\"\\\" style=\\\"box-sizing:border-box;\\\">{{body}}</section></section>\"}]},\"blocks\":{\"quote\":{\"frame\":\"<section data-no-dark=\\\"\\\" style=\\\"box-sizing:border-box;margin:28px 6%;padding:18px 20px;border-top:1px solid #dbe2dd;border-bottom:1px solid #dbe2dd;text-align:center;\\\">{{content}}</section>\",\"textStyle\":\"margin:0;font-size:16.5px;line-height:1.75;font-weight:500;color:#1f2421;\"},\"image\":{\"frame\":\"<section data-no-dark=\\\"\\\" style=\\\"box-sizing:border-box;margin:22px 0;border-radius:8px;overflow:hidden;\\\">{{content}}</section>\"},\"rule\":{\"frame\":\"<section data-no-dark=\\\"\\\" style=\\\"box-sizing:border-box;width:36%;margin:30px auto;\\\">{{content}}</section>\"},\"ending\":{\"frame\":\"<section data-no-dark=\\\"\\\" style=\\\"box-sizing:border-box;margin:0;\\\">{{content}}</section>\",\"style\":\"margin-bottom:0;\"}}}}]",
+  "nativePreset": {
+    "id": "nordic-monograph",
+    "label": "北欧专刊",
+    "category": "简约清爽",
+    "keywords": "北欧风 极简 建筑美学 设计师 纯色纸面 Nordic Monograph",
+    "summary": "建筑冷灰白纸配鼠尾草绿浅底章题与居中引文，克制而有呼吸感。适合设计专栏、建筑空间与极简长文。",
+    "visualFamily": "editorial",
+    "supportsImages": true,
+    "topics": [
+      "北欧风",
+      "极简",
+      "建筑美学",
+      "设计师",
+      "纯色纸面",
+      "Nordic Monograph"
+    ],
+    "instruction": "建筑冷灰白纸配鼠尾草绿浅底章题与居中引文，克制而有呼吸感。适合设计专栏、建筑空间与极简长文。",
+    "design": {
+      "id": "nordic-monograph",
+      "label": "北欧专刊",
+      "category": "简约清爽",
+      "keywords": "北欧风 极简 建筑美学 设计师 纯色纸面 Nordic Monograph",
+      "summary": "建筑冷灰白纸配鼠尾草绿浅底章题与居中引文，克制而有呼吸感。适合设计专栏、建筑空间与极简长文。",
+      "visualFamily": "editorial",
+      "supportsImages": true,
+      "typography": {
+        "font": "sans",
+        "titleSize": 21,
+        "titleWeight": 700,
+        "bodySize": 15.5,
+        "lineHeight": 1.94,
+        "paragraphGap": 18
+      },
+      "palette": {
+        "paper": "#f7f8f7",
+        "ink": "#1f2421",
+        "accent": "#526d5f",
+        "panel": "#edf1ee",
+        "muted": "#616e66"
+      }
+    }
+  }
+}
