@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "type": "motion-projects",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "resources": [
     {
       "id": "motion-template-project-creator-collage",
@@ -397,6 +397,42 @@
         "generationModel": "gpt-image-2.5-sunburst",
         "revealMethod": "unchanged-original-photo; independent-vector-gold-frame; transparent-overlay",
         "defaultMode": "photo"
+      }
+    },
+    {
+      "id": "motion-template-project-foxwen-kinetic-red",
+      "type": "motion-template",
+      "version": "1.0.0",
+      "name": "狐文 · 黑红快剪介绍片 · 完整工程",
+      "description": "黑红白快切、宋体大字、轨道旋转和滚动字带。16 个镜头展现狐文从选题到公众号草稿的流程，内嵌成片的原创电子配乐与音效。",
+      "tags": [
+        "完整工程",
+        "视频动效",
+        "黑红快剪",
+        "原生可编辑"
+      ],
+      "assetPath": "assets/motion/project-foxwen-kinetic-red.motion.json",
+      "byteSize": 4379957,
+      "sha256": "1d5a7ed9f9b39bb88ddde421d8f1f7eb145754f14225bf16cf5d375c189f35a5",
+      "mimeType": "application/json",
+      "previewPath": "previews/motion/project-foxwen-kinetic-red.png",
+      "previewByteSize": 52868,
+      "previewSha256": "2db3331999d239a70eef0acc4ae5fa337c31c5b9ad087b82b1f1fd210d2c420e",
+      "previewMimeType": "image/png",
+      "license": "狐文工程示例",
+      "licenseURL": "",
+      "attribution": "狐文原生工程与官方界面素材；原创配乐与音效",
+      "featured": true,
+      "updatedAt": "2026-12-13T15:54:25+08:00",
+      "details": {
+        "templateId": "project-foxwen-kinetic-red",
+        "engine": "huwen-motion-v1",
+        "payloadKind": "full-project",
+        "previewKind": "rendered-frame",
+        "durationSeconds": 60,
+        "sceneCount": 16,
+        "width": 1280,
+        "height": 720
       }
     }
   ]
