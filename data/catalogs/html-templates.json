@@ -1,8 +1,44 @@
 {
   "schemaVersion": 2,
   "type": "html-templates",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "resources": [
+    {
+      "id": "cw-html-rose-paper-essay",
+      "type": "html-template",
+      "version": "1.0.0",
+      "name": "粉笺随笔",
+      "description": "粉色标题卡与自动编号小节，浅粉底正文配松行距和段首缩进，图片加细框，原有图注随图显示。",
+      "tags": [
+        "情感随笔",
+        "生活记录",
+        "粉色",
+        "编号小节"
+      ],
+      "assetPath": "assets/templates/rose-paper-essay.json",
+      "previewPath": "previews/templates/rose-paper-essay.jpg",
+      "byteSize": 9954,
+      "previewByteSize": 104369,
+      "sha256": "4b05bc45bc06cefc0db4671ec75ccf714cdc528844a5da55ec5cf0e4f8f47677",
+      "previewSha256": "49ec0e01b2de1512370a58bc4ce6c5ea383642c7afb308e480d14b806f660eaa",
+      "mimeType": "application/json",
+      "previewMimeType": "image/jpeg",
+      "license": "workbench-original",
+      "attribution": "狐文实现，版式参考公众号「阿珂随笔」。",
+      "featured": false,
+      "updatedAt": "2026-12-28T14:44:50+08:00",
+      "details": {
+        "categoryId": "editorial",
+        "category": "杂志图文",
+        "backgroundKind": "none",
+        "compatible": true,
+        "compatibility": "full",
+        "adaptation": "imported-structure-v2",
+        "slug": "rose-paper-essay",
+        "supportsImages": true,
+        "documentPath": "documents/rose-paper-essay.html"
+      }
+    },
     {
       "id": "cw-html-celadon-tea",
       "type": "html-template",
